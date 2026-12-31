@@ -1,0 +1,24 @@
+bin/
+obj/
+node_modules/
+.angular/
+dist/
+publish/
+*.zip
+api/wwwroot/
+api/appsettings.Development.json
+
+# Backups have customer names and phone numbers
+backups/
+*.bacpac
+*.bak
+*.csv
+
+# Terraform's own files. The state file has passwords in it.
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+infra/*.secret.tfvars
+crash.log
+.claude/
